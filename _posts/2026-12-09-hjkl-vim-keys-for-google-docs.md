@@ -1,8 +1,7 @@
 ---
 layout: post
 title: "hjkl: vim keys for Google Docs and Claude Docs"
-# TODO: set published to true (or remove this line) once the Chrome Web Store URL is in below.
-published: false
+published: true
 ---
 
 I've been customizing vim keybindings since [before this blog covered anything else](/2016/11/21/vim-timeout/), and most of my day lives in a terminal where hjkl just works. Then I open a Google Doc to write a design doc and I'm back to reaching for arrow keys and dragging a mouse to select a paragraph. So I built [hjkl](https://github.com/allcentury/hjkl), a Chrome extension that adds modal vim editing to Google Docs and Claude Docs.
