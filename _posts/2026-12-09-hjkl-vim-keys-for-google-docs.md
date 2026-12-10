@@ -40,7 +40,7 @@ Claude Docs got an adapter too. Its editor is a normal contenteditable (Tiptap/P
 
 hjkl is open source, and it's free.
 
-- **Install it:** [hjkl on the Chrome Web Store](TODO-CHROME-WEB-STORE-URL)
+- **Install it:** [hjkl on the Chrome Web Store](https://chromewebstore.google.com/detail/hjkl/jloopodapmlmgleaoeilnfbkicgmeeba)
 - **Read the code, file an issue or send a PR:** [github.com/allcentury/hjkl](https://github.com/allcentury/hjkl)
 
 <!-- TODO: replace TODO-CHROME-WEB-STORE-URL above with the listing URL once the store review is approved. -->
